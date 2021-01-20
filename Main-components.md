@@ -2,7 +2,7 @@
 
 BitDemon serverside framework consists of 4 services, that games connects to:
 
-1. Stun server (stun.au.demonware.net) - Stun servers are used to check NAT status of client and they communications are unencrypted and fairly simple to understand.
-2. Auth server (blur-pc-live.auth.mmp3.demonware.net) - Auth server is responsible for authentication of client and generation 2 tickets - game ticket and LSG ticket, that play the key role in whole process. Unlike in CoD conterpart, Blur is using login/pass auth, not a steam one.
-3. LSG server (blur-pc-live.lsg.mmp3.demonware.net) - Lobby-Storage-Group server. LSG server is central process of BitDemon. It's responsible for everything related to "playing the game" process. Matches, user stats, leaderbords, matchmaking, friends.
-4. Content server (blur.cs.demonware.net) - the least researched one. According to all evidence, on PC version it's responsible for player userpics, but seems to be broken. All other functionality is yet to be discovered.
+1. **Stun server** (stun.au.demonware.net) - Stun servers are used to check NAT status of client and they communications are unencrypted and fairly simple to understand.
+2. **Auth server** (blur-pc-live.auth.mmp3.demonware.net) - Auth server is responsible for authentication of client and generation 2 tickets - game ticket and LSG ticket, that play the key role in whole process. Unlike in CoD conterpart, Blur is using login/pass auth, not a steam one.
+3. **LSG server** (blur-pc-live.lsg.mmp3.demonware.net) - Lobby-Storage-Group server. LSG server is central process of BitDemon. It's responsible for everything related to "playing the game" process. Matches, user stats, leaderbords, matchmaking, friends.
+4. **Content server** (blur.cs.demonware.net) - the least researched one. According to all evidence, on PC version it's responsible for player userpics, but seems to be broken. All other functionality is yet to be discovered.
