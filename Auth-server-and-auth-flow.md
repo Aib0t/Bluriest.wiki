@@ -1,5 +1,5 @@
 # Auth server
-### Main points
+## Main points
 
 Auth server main purpose is to authorize (no way!) user and generate 2 tickets - game ticket and LSG ticket.
 
@@ -7,7 +7,8 @@ Auth server main purpose is to authorize (no way!) user and generate 2 tickets -
 
 **LSG ticket** - serves as a token to access online features. Can't be decrypted by client-generated keys (or could it?)
 
-### Flow
+## Flows
+### Authorization flow
 
 Auth flow in Blur is using server auth flow from CoD MW2.
 
@@ -17,11 +18,15 @@ Auth flow in Blur is using server auth flow from CoD MW2.
 4. Client tries to decrypt game ticket using password as a base for a key.
 5. If client is successful in doing so, user is considered authenticated and LSG ticket is later being used to get access to LSG server.
 
+### Register flow
+
+//TODO
+
 ### Flow example
 
 //TODO: fill with packets.
 
-### Response codes
+## Response codes
 
 BD_AUTH_ACCOUNT_EXPIRED=713,  
 BD_AUTH_ACCOUNT_LOCKED=714,  
