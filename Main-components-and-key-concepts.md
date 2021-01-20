@@ -16,6 +16,8 @@ BitDemon is used CoD series, since MW1. Which makes protocol fairly researched w
 
 The biggest obstacle in working emulator for Blur is differences and blank spots. So far, LSG packets, doesn't align with CoD counterparts.
 
+Packets types values are vastly different, but structures are the same. Logic behind main services are identical.
+
 # Key concepts
 ### Ports
 Blur is using 3074 TCP fro Auth and LSG servers and 3074 UDP for stun. Occasionally, it uses http module to retrieve data. Ports are vary from game to game
