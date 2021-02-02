@@ -1,0 +1,24 @@
+### Blur can be run with unpacked files, if file structure is preserved [UNTESTED]
+
+> No need to repackage the file. Game read files from the extracted folder. Delete or rename the original file.
+
+> Works, but with proper directory structure, the same inside the pak file. So will not have problem with character limit.
+
+### PGR 4 file format
+
+Re: Project Gotham Racing 4 models (.pak_hrd)
+
+`
+Post by chrrox » Thu Jul 22, 2010 1:35 am
+this format looks annoying
+the file is zlib compressed sections and appears to store information about the extracted files in the original file table.
+like the model structure and dds headers.
+a custom program would be needed to read these as i do not know how to read zlib easily in max.
+`
+
+`
+Most of the data for the car is in the Peugeot_Flux.pak_hrd file. This file contains mostly compressed data chunks with uncompressed data in between. I use the program "offzip" to decompress the data. The decompressed data contains no headers as the header information was already uncompressed.
+The compressed data starting at offset 000947ad is almostly certainly the main model's vertex data, however it does not use standard floating point. The compressed data starting at offset 000cf16d is the face array index, which are tristrips that are reset by the bytes "FF FF". This file references a model containing around 17,000 vertexes. The compressed data starting at 0002b07d contains a dds texture. The smallest compressed chunks contain a model that has 31 vertexes.
+Over all there are 118 compressed chunks.
+`
+
