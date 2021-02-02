@@ -34,3 +34,13 @@ Joined: Wed Jul 30, 2014 9:32 pm
 Posts: 11886 	
 Use the new script 0.3.3 http://aluigi.org/bms/blur.bms but first edit the WORK_AROUND variable in it with a text editor for setting it to 1.
 `
+`
+Game Ripper 	
+ Post subject: Re: 007 James Bond Blood Stone PS3 (pak) tool
+PostPosted: Thu Jan 31, 2019 9:24 pm 
+Joined: Sat Sep 02, 2017 12:56 pm
+Posts: 121 	
+Hi, may I ask someone to look into this? I'm unpacking files from Blood Stone PS3 & the script (blur.bms with edited WORK_AROUND variable) works with most PAKs but this one.
+I tried both quickbms.exe & quickbms_4gb_files.exe but result is always the same: the program extracts 1 file and stops because there's a memory allocation problem.
+Bye and thanks in advance!
+`
