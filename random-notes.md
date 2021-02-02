@@ -22,3 +22,16 @@ The compressed data starting at offset 000947ad is almostly certainly the main m
 Over all there are 118 compressed chunks.
 `
 
+
+### 007 blood stone .pak
+
+`
+Post subject: Re: 007 James Bond Blood Stone PS3 (pak) tool
+PostPosted: Wed Jan 17, 2018 1:41 pm 
+Site Admin
+User avatar
+
+Joined: Wed Jul 30, 2014 9:32 pm
+Posts: 11886 	
+Use the new script 0.3.3 http://aluigi.org/bms/blur.bms but first edit the WORK_AROUND variable in it with a text editor for setting it to 1.
+`
