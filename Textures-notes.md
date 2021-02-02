@@ -52,3 +52,15 @@ https://android.googlesource.com/platform/external/free-image/+/71163caf89862f79
 https://gitlab.studiumdigitale.uni-frankfurt.de/dschiffner/gf/blob/06252c3a26db84ba9e6cb784f29e9695455daf49/GFcore/Imaging/ImageDDS.cpp
 https://github.com/mzhg/android_opengl/blob/master/app/src/main/java/com/nvidia/developer/opengl/utils/NvImage.java
 https://github.com/cdcseacave/openMVS/blob/master/libs/IO/ImageDDS.cpp
+
+### .ipf
+
+Somehow related to illustrator of all things (form Blur2 exe strings):
+
+
+
+Ipf::C_IpfReader::ImportScene:File version (%d.%d) is old not all features will be supported  
+Ipf::C_IpfReader::ImportScene:File version (%d.%d) has been deprecated - current version is : (%d.%d)  
+Ipf::C_IpfReader::ImportScene:Failed to read '%s', ".ipf" file type expected!!  
+Z:\buildagent\workspace\Bizarre\Blur2\Dev\z\Game\code\Mercury\Library\UI\./source\ui\Illustrator\Ipf\IpfReader.cpp  
+ipf  
