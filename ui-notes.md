@@ -2,15 +2,6 @@
 
 ## UI
 
-Ui is stored in lua and builded using in-house solution:
-
-`
-luntbuild  
-UKLPLBUILDER14  
-2010.05.26.1  
-Revision 59288  
-`
-
 ### All mentioned UI lua files:
 
 `
