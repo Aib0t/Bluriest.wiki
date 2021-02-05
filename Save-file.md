@@ -7,6 +7,7 @@ Save file is zlib compressed. There is a short header
 After which zlib compressed part begins.
 
 **Please be careful with sharing you save files online, because they contains login/pass/license key for online multiplayer in plain text**
+
 Save format is yet to be researched. Currently save is know to hold the following info:
 
 - User online credentials
