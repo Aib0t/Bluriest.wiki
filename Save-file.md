@@ -15,3 +15,11 @@ Save format is yet to be researched. Currently save is know to hold the followin
 - User loadouts
 - Control settings (key bindings)
 - Car settings (mods/paint jobs)
+
+
+1) Multiplayer save and Singleplayer save are 2 separate files, sharing similiar structure.
+2) In singleplayer car unlock state is separated from fan progression. 
+3) Available cars in singleplayer/multiplayer are specified by playlist files.
+4) Playlists files are responsible for premade modes settings (those one you can see in lan) and avalible cars.
+5) Those car lists are different for singleplayer and multiplayer.
+6) Cars ids stored in schema file in game client files.
